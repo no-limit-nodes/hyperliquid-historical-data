@@ -193,3 +193,13 @@ Yes. Pass `--data` with any folder that contains `tables/*.parquet` in the same 
 ## License
 
 The code in this repository is under the [MIT License](./LICENSE). The sample data is downloaded from nolimitnodes.com and is covered by the [NoLimitNodes terms](https://nolimitnodes.com/terms).
+
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [pumpfun-historical-data](https://github.com/no-limit-nodes/pumpfun-historical-data): Pump.fun historical data sample with DuckDB backtesting recipes
+- [nolimitnodes-solana-data-examples](https://github.com/no-limit-nodes/nolimitnodes-solana-data-examples): DuckDB and Python examples for Solana swap and block datasets
+- [solana-block-archive-verifier](https://github.com/no-limit-nodes/solana-block-archive-verifier): Verify a Solana block archive against SHA-256 manifests
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
